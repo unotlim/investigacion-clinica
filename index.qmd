@@ -1,0 +1,34 @@
+---
+title: "Anatomía y Fisiología de la Investigación"
+subtitle: "De la Pregunta a la Inferencia: Un enfoque clínico"
+listing:
+  contents: capsulas
+  type: grid
+  sort: "date desc"
+  categories: true
+---
+
+Bienvenidos a este repositorio de cápsulas metodológicas basadas en el marco de **Browner et al. (2022)**. Aquí exploramos cómo la **anatomía** (el diseño) sostiene la **fisiología** (la validez) de un estudio.
+
+### Acceso a las Cápsulas Metodológicas
+
+A continuación, puedes acceder a las cápsulas mediante la grilla automática o a través de estos enlaces directos:
+
+1.  **[Cápsula 1: Resumen de la Anatomía y Fisiología](capsulas/capsula1.qmd)**
+2.  **[Cápsula 2: Los Cinco Elementos del Plan](capsulas/capsula2.qmd)**
+3.  **[Cápsula 3: Diseño del Estudio](capsulas/capsula3.qmd)**
+4.  **[Cápsula 4: Función del Diseño](capsulas/capsula4.qmd)**
+5.  **[Cápsula 5: Inferencia Causal](capsulas/capsula5.qmd)**
+6.  **[Cápsula 6: Ejercicio de Evaluación Formativa](capsulas/capsula6.qmd)**
+
+---
+
+**Cita Bibliográfica:**
+* Browner, Warren, S. et al. *Diseño de investigaciones clínicas*. (5ta Edición). Wolters Kluwer Health, 2022.
+
+**Nota de autoría:**
+* En la estructura pedagógica y redacción de los guiones de estas cápsulas se utilizó la inteligencia artificial Google Gemini como herramienta de apoyo para la síntesis de información y propuestas didácticas. 
+* El contenido final fue revisado y validado técnicamente por el autor.
+
+**Entorno de Desarrollo:**
+* El código Quarto fue desarrollado en R Core Team (2025).

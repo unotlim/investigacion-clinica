@@ -1,0 +1,8 @@
+# Este archivo le dice a Quarto que todo lo que esté en esta carpeta son diapositivas
+format:
+  revealjs:
+    theme: sky
+    transition: slide
+    slide-number: true
+    footer: "Cápsulas de Investigación Clínica - Browner et al. (2022)"
+    embed-resources: false

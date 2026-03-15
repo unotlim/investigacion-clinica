@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Cápsulas de Investigación Clínica"
+  description: "Guía basada en Browner et al. (2022)"
+  navbar:
+    background: primary
+    left:
+      - href: index.qmd
+        text: Inicio
+      - text: "Contenidos"
+        menu:
+          - href: capsulas/capsula1.qmd
+            text: "Anatomía y Fisiología de la Investigación"
+          - href: capsulas/capsula2.qmd
+            text: "Cinco elementos de la Anatomía"
+          - href: capsulas/capsula3.qmd
+            text: "El Diseño, último elemento de la Anatomía"
+          - href: capsulas/capsula4.qmd
+            text: "Como funciona el Diseño del Estudio"
+          - href: capsulas/capsula5.qmd
+            text: "Como funciona la Inferencia Causal"
+          - href: capsulas/capsula6.qmd
+            text: "Coloca a prueba tu aprendizaje"
+          # Aquí irás añadiendo las demás cápsulas poco a poco
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-fold: true
+
